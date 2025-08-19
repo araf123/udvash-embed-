@@ -180,6 +180,9 @@ export async function registerRoutes(app: Express): Promise<Server> {
         processedData: parsedData
       });
 
+      // Clear existing data for this category before processing new upload
+      await storage.deleteSubjectsByCategory(category.id);
+      
       // Process the data and create subjects, chapters, and videos
       await processUploadedData(parsedData, category.id);
 
@@ -235,17 +238,20 @@ export async function registerRoutes(app: Express): Promise<Server> {
           videoCount: (videosList as any[]).length
         });
 
-        // Create videos
+        // Create videos with sequential lecture numbering
         const videos = [];
+        let lectureNumber = 1;
         for (const videoData of videosList as any[]) {
-          const title = await getYouTubeVideoTitle(videoData.youtubeId);
+          const originalTitle = await getYouTubeVideoTitle(videoData.youtubeId);
+          const lectureTitle = `Lecture ${lectureNumber}: ${originalTitle}`;
           videos.push({
             chapterId: chapter.id,
             youtubeId: videoData.youtubeId,
-            title,
+            title: lectureTitle,
             url: videoData.url,
             thumbnail: `https://img.youtube.com/vi/${videoData.youtubeId}/hqdefault.jpg`
           });
+          lectureNumber++;
         }
 
         if (videos.length > 0) {

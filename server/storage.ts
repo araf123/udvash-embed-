@@ -44,6 +44,9 @@ export interface IStorage {
   bulkCreateSubjects(subjects: InsertSubject[]): Promise<Subject[]>;
   bulkCreateChapters(chapters: InsertChapter[]): Promise<Chapter[]>;
   bulkCreateVideos(videos: InsertVideo[]): Promise<Video[]>;
+  
+  // Clear data for re-upload
+  deleteSubjectsByCategory(categoryId: string): Promise<void>;
 }
 
 export class DatabaseStorage implements IStorage {
@@ -137,6 +140,23 @@ export class DatabaseStorage implements IStorage {
 
   async bulkCreateVideos(videosList: InsertVideo[]): Promise<Video[]> {
     return await db.insert(videos).values(videosList).returning();
+  }
+
+  async deleteSubjectsByCategory(categoryId: string): Promise<void> {
+    // Delete videos first (due to foreign key constraints)
+    const subjectsInCategory = await db.select().from(subjects).where(eq(subjects.categoryId, categoryId));
+    
+    for (const subject of subjectsInCategory) {
+      const chaptersInSubject = await db.select().from(chapters).where(eq(chapters.subjectId, subject.id));
+      
+      for (const chapter of chaptersInSubject) {
+        await db.delete(videos).where(eq(videos.chapterId, chapter.id));
+      }
+      
+      await db.delete(chapters).where(eq(chapters.subjectId, subject.id));
+    }
+    
+    await db.delete(subjects).where(eq(subjects.categoryId, categoryId));
   }
 }
 
