@@ -38,12 +38,13 @@ The server follows a REST API pattern with Express.js:
 - Implemented repository pattern through storage layer for better separation of concerns
 
 ### Data Storage Solutions
-The application uses PostgreSQL as the primary database:
+The application uses Neon serverless PostgreSQL as the primary database:
 
-- **Database**: PostgreSQL with connection pooling via Neon serverless
+- **Database**: Neon serverless PostgreSQL with WebSocket connections
 - **Schema Design**: Hierarchical structure (Categories → Subjects → Chapters → Videos)
 - **ORM**: Drizzle ORM with Zod schema validation
 - **Migrations**: Drizzle Kit for database migrations and schema management
+- **Connection**: Uses @neondatabase/serverless with WebSocket support
 
 **Schema Structure**:
 - Categories (master/marathon learning types)
