@@ -1,0 +1,61 @@
+Physics 1st Paper
+Chapter 1: Physical World and Measurement
+Chapter 2: Vector
+Chapter 3: Dynamics
+Chapter 4: Newtonian Mechanics
+Chapter 5: Work, Energy and Power
+Chapter 6: Gravitation and Gravity
+Chapter 7: Structural Properties of Matter
+Chapter 8: Periodic Motion
+Chapter 9: Wave
+Chapter 10: Ideal Gas and Kinetic Theory of Gases
+Physics 2nd Paper
+Chapter 1: Thermodynamics
+Chapter 2: Static Electricity
+Chapter 3: Current Electricity
+Chapter 4: Magnetic Effect of Electric Current and Magnetism
+Chapter 5: Electromagnetic Induction and Alternating Current
+Chapter 6: Geometrical Optics
+Chapter 7: Physical Optics
+Chapter 8: Introduction to Modern Physics
+Chapter 9: Atomic Model and Nuclear Physics
+Chapter 10: Semiconductor and Electronics
+Chapter 11: Astronomy
+Chemistry 1st Paper
+Chapter 1: Safe Use of Laboratory
+Chapter 2: Qualitative Chemistry
+Chapter 3: Periodic Properties of Elements and Chemical Bonding
+Chapter 4: Chemical Change
+Chapter 5: Applied Chemistry
+Chemistry 2nd Paper
+Chapter 1: Environmental Chemistry
+Chapter 2: Organic Chemistry
+Chapter 3: Quantitative Chemistry
+Chapter 4: Electrochemistry
+Chapter 5: Economic Chemistry
+Higher Mathematics 1st Paper
+Chapter 1: Matrix and Determinant
+Chapter 2: Vector
+Chapter 3: Straight Line
+Chapter 4: Circle
+Chapter 5: Permutation and Combination
+Chapter 6: Trigonometric Ratios
+Chapter 7: Trigonometric Ratios of Associated and Compound Angles
+Chapter 8: Function and Graph of Function
+Chapter 9: Differentiation
+Chapter 10: Integration
+Higher Mathematics 2nd Paper
+Chapter 1: Real Numbers and Inequality
+Chapter 2: Linear Programming
+Chapter 3: Complex Number
+Chapter 4: Polynomial and Polynomial Equation
+Chapter 5: Binomial Expansion
+Chapter 6: Conics
+Chapter 7: Inverse Trigonometric Function and Trigonometric Equation
+Chapter 8: Statics
+Chapter 9: Motion of a Particle in a Plane
+Chapter 10: Measures of Dispersion and Probability
+English
+English Grammar
+English Literature
+English Written
